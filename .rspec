@@ -1,0 +1,4 @@
+--format json
+--out tmp/rspec_results.json
+--format progress
+--require spec_helper
